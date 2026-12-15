@@ -1,0 +1,18 @@
+'JointChen.seven_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointChen.six_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointChen.four_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointChen.frozen_iff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointChen.frozen_iff_four_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointChen.frozen_of_exceptional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointChen.four_proportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointChen.four_uniform (hGRH : DoubleChen.PrimeSieve.ProgressionGRH) :
+  JointChen.lower fun N => ↑(JointChen.cleanAt 4 N).card
+JointChen.four_proportion (hGRH : DoubleChen.PrimeSieve.ProgressionGRH) :
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    N % 6 = 0 ∨ N % 6 = 4 →
+      3 / 200 * ↑(JointChen.bandSet N).card + DoubleChen.PrimeSieve.Fine.smallMain / 40000 * ↑N / Real.log ↑N ^ 3 ≤
+        ↑(JointChen.bandSet N ∩ JointChen.cleanAt 4 N).card
+JointChen.frozen_iff_four_gap :
+  JointChen.Frozen ↔ JointChen.lower fun N => ↑(JointChen.cleanAt 4 N).card - ↑(JointChen.excess N).card
+JointChen.frozen_of_exceptional_bound (hGRH : DoubleChen.PrimeSieve.ProgressionGRH) (hx : JointChen.exceptionalBound) :
+  JointChen.Frozen

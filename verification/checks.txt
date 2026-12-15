@@ -1,0 +1,41 @@
+Lean source hashes verified: 69
+methods/sieve/generate.py --check
+FineBetaBasis matches
+FineBetaNumbers matches
+FineBetaOps matches
+FineBeta matches
+FineBetaScale matches
+FineBetaWeights matches
+methods/sieve/barrier.py
+lower error >= 1 through s = prefix/16: [32, 43, 52, 58, 62, 66, 68, 70, 71, 72, 73, 73, 73, 74]
+u>=37/4, layer numerators j=2,...,9 with denominator 10000000 : [20830668, 14757514, 4487531, 588914, 28534, 315, 0, 0]
+single-side loss for P3 at least 2552647/5000000
+single-side loss for P2 at least 2482851/1250000
+beta=5 and u>=10, fourth layer alone at least 1314527/2500000
+methods/sieve/transfer.py
+Chen 48 /100, integer coefficients 28066347665745 22629890015853 5212647749889 surplus 223809900003/100000000000000
+Chen 49 /100, integer coefficients 28068088959803 22121135139813 5106267183565 surplus 33627465457/4000000000000
+Transfer 526 /1000, integer coefficients 28071103063671 30812932980714 2533153655019 surplus -26084532753/12500000000000
+Transfer 528 /1000, integer coefficients 28071184285736 30676161352532 2571583758077 surplus -33393308719/100000000000000
+Transfer 529 /1000, integer coefficients 28071222809318 30609907849734 2590757257533 surplus 52072217117/100000000000000
+Transfer 530 /1000, integer coefficients 28071260003508 30545011271551 2609901935118 surplus 5446026683/4000000000000
+methods/boxes/check-p4.js
+All finite checks passed. {
+  U: 1284384n,
+  L: 724216n,
+  masses: [ 2357824853n, 309259642n, 21051932n, 659710n, 7488n, 70n, 31n ],
+  total: 2688803726n
+}
+methods/boxes/check-p35.js
+Scale and bounds 1000000000000n 878632427213n 461654908086n 427038863479n 30081755519n 892233315436n 771950014444n 12737606537n
+methods/moments/check_obstruction.py
+Exact checks passed. Symmetric moment rows: 39 pair columns: 3003 interior entries: 39
+Target mass in the original independent pair: 12416867761/110649369600
+Target mass for the three-coordinate perturbation: 0
+methods/moments/check_three.py
+Joint lower bound 23233/600000
+Tolerated relative moment error strictly below 3319/266871 0.012436720363021835
+Single-coordinate tests admit mass 0 on target. Support size 19
+methods/moments/check_joint_parity.py
+Exact parity moment checks 19 rows, 77 columns
+Exact parity moment checks 106 rows, 3003 columns

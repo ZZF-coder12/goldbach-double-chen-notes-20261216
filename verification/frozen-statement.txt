@@ -1,0 +1,12 @@
+by
+  classical
+  exact
+    let roughTwo : ℕ → ℕ → Prop := fun N m =>
+      m.Prime ∨ ∃ q r : ℕ, q.Prime ∧ r.Prime ∧ q < r ∧
+        N < q ^ (12 : ℕ) ∧ m = q * r
+    let good : ℕ → ℕ := fun N =>
+      ((Finset.Icc (N / 3) (2 * N / 3)).filter (fun p : ℕ =>
+        p.Prime ∧ roughTwo N (p + 2) ∧ roughTwo N (N - p))).card
+    ∃ c : ℝ, 0 < c ∧ ∃ N₀ : ℕ, 12 ≤ N₀ ∧
+      ∀ N : ℕ, N₀ ≤ N → (N % 6 = 0 ∨ N % 6 = 4) →
+        c * (N : ℝ) / (Real.log (N : ℝ)) ^ 3 ≤ (good N : ℝ)
